@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal learning portfolio and introduction.">
+  <meta name="theme-color" content="#f4f1eb">
+  <title>Personal Portfolio | Student</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Home">P<span>.</span></a>
+    <nav aria-label="Main navigation" data-i18n-aria="navLabel">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#education" data-i18n="navEducation">Education</a>
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#interests" data-i18n="navInterests">Interests</a>
+    </nav>
+    <div class="header-tools">
+      <label class="sr-only" for="language" data-i18n="languageLabel">Choose language</label>
+      <select id="language">
+        <option value="en">EN</option><option value="ru">RU</option><option value="kk">ҚАЗ</option>
+      </select>
+      <a class="contact-link" href="#contact" data-i18n="contactButton">Contact details</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">STUDENT · INFORMATION SYSTEMS</span></p>
+        <h1 id="hero-title"><span data-i18n="heroHello">Hello, I'm</span><br><em id="person-name">Altynai</em><span class="period">.</span></h1>
+        <p class="hero-lead" data-i18n="heroLead">I study Information Systems and enjoy creative work in music, dance and acting.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#about" data-i18n="explore">Explore my story <span aria-hidden="true">↓</span></a><a class="text-link" href="#work" data-i18n="seeWork">Selected work <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="sun"></div>
+        <div class="portrait"><div class="portrait-hair"></div><div class="portrait-face"><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="nose"></span><span class="smile"></span></div><div class="portrait-shirt"></div></div>
+        <span class="art-caption" data-i18n="artCaption">CURIOUS BY NATURE</span>
+        <span class="art-number">01 / 03</span>
+      </div>
+      <div class="hero-bottom"><span data-i18n="basedIn">KAZAKHSTAN</span><a href="#about" aria-label="Scroll to about" class="scroll-cue">↓</a><span data-i18n="portfolioTag">PERSONAL PORTFOLIO · 2026</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-index">01 <span>/</span> <span data-i18n="sectionAbout">ABOUT</span></div>
+      <div class="intro-grid"><h2 data-i18n="aboutTitle">A little about<br>who I am.</h2><div class="intro-text"><p class="large-copy" data-i18n="aboutCopy">I'm a student of Information Systems with a strong interest in the creative arts.</p><p data-i18n="aboutDetail">This portfolio introduces my studies, interests and a creative achievement.</p></div></div>
+    </section>
+
+    <section class="education section-wrap" id="education">
+      <div class="section-index">02 <span>/</span> <span data-i18n="sectionEducation">EDUCATION</span></div>
+      <div class="section-heading"><h2 data-i18n="educationTitle">Learning, step<br>by step.</h2><p data-i18n="educationLead">The places and subjects shaping how I think.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-year" data-i18n="currentLabel">CURRENT</div><div><h3 data-i18n="university">Kazakh-British Technical University</h3><p data-i18n="major">Information Systems</p><p class="muted" data-i18n="universityNote">Undergraduate studies · Almaty</p></div><span class="timeline-mark" aria-hidden="true">↗</span></article>
+        <article class="timeline-item"><div class="timeline-year" data-i18n="previousLabel">PREVIOUS</div><div><h3 data-i18n="school">School of Information Technology and Engineering</h3><p class="muted" data-i18n="schoolNote">Previous school</p></div><span class="timeline-mark" aria-hidden="true">↗</span></article>
+      </div>
+      <div class="subject-strip"><span class="eyebrow" data-i18n="subjectsTitle">COMPLETED SUBJECTS</span><div id="subject-tags" class="tag-list"><span class="tag">Databases</span><span class="tag">Cisco</span><span class="tag">Java OOP</span><span class="tag">Python</span><span class="tag">Web development</span><span class="tag">C++</span><span class="tag">and others</span></div></div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-index">03 <span>/</span> <span data-i18n="sectionWork">SELECTED WORK</span></div>
+      <div class="section-heading"><h2 data-i18n="workTitle">Learning by<br>making.</h2><p data-i18n="workLead">Projects and milestones, described accurately and shared with care.</p></div>
+      <div class="work-grid" id="project-list">
+        <article class="project-card project-featured"><div class="project-art art-shape"><span class="shape-ring"></span><span class="shape-square"></span><span class="shape-star">✳</span></div><div class="project-meta"><span data-i18n="awardLabel">STUDENT-REPORTED AWARD</span></div><h3 data-profile="achievementTitle">1st place — Ata Mura Republican Dombra Competition (2017)</h3><p data-profile="achievementText">The student reports winning other creative Olympiads; supporting records have not been reviewed.</p></article>
+        <article class="project-card"><div class="project-art art-grid"><span>✦</span><div class="mini-window"><i></i><i></i><i></i><b></b><b></b><b></b></div></div><div class="project-meta"><span data-i18n="creativeLabel">CREATIVE INTERESTS</span></div><h3 data-i18n="creativeTitle">Music, dance and acting</h3><p data-i18n="creativeText">I enjoy playing guitar, ukulele, piano and dombra, as well as dancing and acting.</p></article>
+      </div>
+    </section>
+
+    <section class="interests section-wrap" id="interests">
+      <div class="section-index">04 <span>/</span> <span data-i18n="sectionInterests">BEYOND THE SCREEN</span></div>
+      <div class="interest-grid"><h2 data-i18n="interestsTitle">Curiosity has<br>many directions.</h2><div><p class="large-copy" data-i18n="interestsLead">Outside my studies, I make time for music, movement and performance.</p><div id="interest-tags" class="tag-list"><span class="tag">Guitar</span><span class="tag">Ukulele</span><span class="tag">Piano</span><span class="tag">Dombra</span><span class="tag">Dance</span><span class="tag">Acting</span></div></div></div>
+      <div class="future-note"><span class="future-mark">↗</span><div><span class="eyebrow" data-i18n="futureLabel">LOOKING AHEAD</span><p data-i18n="futureText">No future plans are shared in this public profile.</p></div></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact"><div class="section-index">05 <span>/</span> <span data-i18n="sectionContact">CONTACT</span></div><div class="contact-grid"><h2 data-i18n="contactTitle">Contact details</h2><div><a class="contact-email" id="contact-email" href="mailto:a_shunan2@kbtu.kz">a_shunan2@kbtu.kz <span aria-hidden="true">↗</span></a><p class="privacy-note" data-i18n="privacy">This public email address was selected by the student. No private records are published here.</p></div></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#home">P<span>.</span></a><span data-i18n="footerNote">Made with curiosity in Almaty.</span><a href="#home" data-i18n="backTop">Back to top ↑</a><span>© <span id="year">2026</span></span></footer>
+</body>
+</html>
